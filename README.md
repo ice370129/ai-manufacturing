@@ -30,69 +30,6 @@ pip install -r requirements.txt
 3. 配置API密钥（修改config.py）
 4. 运行系统：bash
 streamlit run app.py
-## 📁 项目结构恭喜！🎉 你已经成功将代码上传到GitHub了！
-
-从命令行输出可以看到：
-
-✅ 已成功推送 82 个文件
-✅ 总大小: 4.18 MiB
-✅ 上传速度: 5.48 MiB/s
-✅ 远程仓库已更新: main -> main
-📁 查看你的GitHub仓库
-
-现在访问你的仓库，应该能看到所有文件：
-
-https://github.com/ice370129/ai-manufacturing
-
-🔧 需要立即完善的几件事
-1. 更新README.md文件（最重要！）
-
-当前README只有简单描述，需要完善：
-
-markdown
-# 🏭 图纸自动解析智能体
-
-## 📋 项目介绍
-面向图纸识别、工艺自动编制与数据自动入库的AI制造系统，参加上海电气杯AI+制造大赛。
-
-## ✨ 主要功能
-- 📄 **工程图纸智能解析**：自动识别图纸中的尺寸、公差、材料等信息
-- 🔧 **工艺规则自动编制**：基于知识库自动生成加工工艺
-- 🗃️ **结构化数据自动入库**：将解析结果自动存入数据库
-- 📊 **智能报告生成**：自动生成工艺卡片和质检报告
-
-## 🏗️ 系统架构
-
-输入图纸 → 区域分割 → 特征提取 → 工艺推理 → 数据入库 → 报告生成
-
-↓          ↓           ↓           ↓           ↓
-
-视觉模型   语料库管理   规则引擎   知识库系统   可视化服务
-
-## 🚀 快速开始
-### 环境要求
-- Python 3.8+
-- 依赖包：`pip install -r requirements.txt`
-
-### 运行步骤
-1. 克隆项目：
-
-bash
-
-git clone https://github.com/ice370129/ai-manufacturing.git
-
-2. 安装依赖：
-
-bash
-
-pip install -r requirements.txt
-
-3. 配置API密钥（修改config.py）
-4. 运行系统：
-
-bash
-
-streamlit run app.py
 
 ## 📁 项目结构
 
