@@ -225,3 +225,4 @@ output/*
 *.png
 *.pdf
 !example_drawing.jpg  # 保留一个示例图片
+input_drawings/
