@@ -1,0 +1,165 @@
+{
+  "report_time": "2026-05-12T11:31:01.817603",
+  "summary": {
+    "total_drawings_processed": 3,
+    "successful_parses": 1,
+    "failed_parses": 2,
+    "success_rate_percent": 33.33,
+    "total_processing_time_seconds": 259.31,
+    "avg_time_per_drawing_seconds": 67.75,
+    "fastest_processing_time": 67.75,
+    "slowest_processing_time": 67.75,
+    "fastest_file": "零件图.jpg",
+    "slowest_file": "A1-夹具装配图(1).jpg",
+    "process_cards_generated": 1,
+    "records_saved_to_db": 0
+  },
+  "detailed_results": [
+    {
+      "source_file": "A1-夹具装配图(1).jpg",
+      "source_path": "C:\\Users\\lijun\\Desktop\\ai制造\\ai制造系统 v0.4\\input_drawings\\A1-夹具装配图(1).jpg",
+      "processing_time_seconds": 119.07,
+      "success": false,
+      "parsed_data": {},
+      "timestamp": "2026-05-12T11:28:41.562107",
+      "prompt_type": "assembly_drawing"
+    },
+    {
+      "source_file": "a73d170f736f70703063ccc9a62cc377.jpg",
+      "source_path": "C:\\Users\\lijun\\Desktop\\ai制造\\ai制造系统 v0.4\\input_drawings\\a73d170f736f70703063ccc9a62cc377.jpg",
+      "processing_time_seconds": 72.49,
+      "success": false,
+      "parsed_data": {},
+      "timestamp": "2026-05-12T11:29:54.051888",
+      "prompt_type": "default"
+    },
+    {
+      "source_file": "零件图.jpg",
+      "source_path": "C:\\Users\\lijun\\Desktop\\ai制造\\ai制造系统 v0.4\\input_drawings\\零件图.jpg",
+      "processing_time_seconds": 67.75,
+      "success": true,
+      "parsed_data": {
+        "零件名称": "前刹车调整臂外壳",
+        "零件图号": "",
+        "材料牌号": "",
+        "热处理要求": "",
+        "毛坯类型": "铸件",
+        "尺寸标注与公差": [
+          {
+            "标注内容": "长度",
+            "数值": "70",
+            "公差": "-0.24",
+            "上偏差": "+0.25"
+          },
+          {
+            "标注内容": "宽度",
+            "数值": "47",
+            "公差": ""
+          },
+          {
+            "标注内容": "高度",
+            "数值": "37",
+            "公差": ""
+          },
+          {
+            "标注内容": "孔径1",
+            "数值": "φ13",
+            "公差": "+0.12"
+          },
+          {
+            "标注内容": "孔径2",
+            "数值": "φ16",
+            "公差": "+0.12"
+          },
+          {
+            "标注内容": "螺纹",
+            "数值": "M10",
+            "公差": ""
+          },
+          {
+            "标注内容": "尺寸26",
+            "数值": "26",
+            "公差": "+0.28+0.14"
+          },
+          {
+            "标注内容": "尺寸13.8",
+            "数值": "13.8",
+            "公差": "+0.12"
+          },
+          {
+            "标注内容": "尺寸32",
+            "数值": "32",
+            "公差": "-0.17"
+          },
+          {
+            "标注内容": "其他尺寸",
+            "数值": "60, 66, 100",
+            "公差": ""
+          }
+        ],
+        "形位公差": [],
+        "表面粗糙度": [
+          "Rc1/8",
+          "未注明铸造圆角R3"
+        ],
+        "加工特征": [
+          {
+            "特征类型": "孔",
+            "直径": "φ13",
+            "公差": "+0.12",
+            "位置": "中心"
+          },
+          {
+            "特征类型": "孔",
+            "直径": "φ16",
+            "公差": "+0.12",
+            "位置": "中心"
+          },
+          {
+            "特征类型": "螺纹",
+            "规格": "M10",
+            "位置": "端部"
+          },
+          {
+            "特征类型": "圆角",
+            "半径": "R16",
+            "位置": "过渡"
+          },
+          {
+            "特征类型": "圆角",
+            "半径": "R1",
+            "位置": "槽"
+          },
+          {
+            "特征类型": "圆角",
+            "半径": "R41",
+            "位置": "端部"
+          },
+          {
+            "特征类型": "倒角",
+            "尺寸": "2",
+            "位置": "端部"
+          }
+        ],
+        "加工技术要求": {
+          "加工方法建议": "铸造后机械加工（车削、铣削）",
+          "检测要求": "铸件无砂眼、气孔，尺寸及形位检测",
+          "特殊工艺要求": "铸造起模斜度不大于2°，未注明铸造圆角R3"
+        },
+        "工艺基准": {
+          "设计基准": "中心线及端面",
+          "工艺基准": "以端面和中心线为基准进行加工",
+          "测量基准": "以端面和中心线为测量基准"
+        },
+        "_metadata": {
+          "source_file": "零件图.jpg",
+          "prompt_type": "part_drawing",
+          "model_used": "glm-4.6v-flash",
+          "parse_time": "2026-05-12 11:31:01"
+        }
+      },
+      "timestamp": "2026-05-12T11:31:01.804639",
+      "prompt_type": "part_drawing"
+    }
+  ]
+}

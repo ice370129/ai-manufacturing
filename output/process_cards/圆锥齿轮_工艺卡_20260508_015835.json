@@ -1,0 +1,133 @@
+{
+  "工艺卡片信息": {
+    "卡片编号": "PC-20260508015835",
+    "生成时间": "2026-05-08 01:58:35",
+    "生成方式": "规则引擎自动生成"
+  },
+  "零件信息": {
+    "名称": "圆锥齿轮",
+    "图号": "Z02-00",
+    "材料": "45钢",
+    "批量": 1,
+    "零件类型": "gear",
+    "毛坯类型": "圆钢"
+  },
+  "特征分析": {
+    "part_name": "圆锥齿轮",
+    "part_type": "gear",
+    "blank_type": "圆钢",
+    "material": "45钢",
+    "features": {
+      "holes": [
+        {
+          "description": "轴径",
+          "size": "φ30",
+          "tolerance": "±0.017",
+          "type": "general_hole"
+        },
+        {
+          "description": "直径",
+          "size": "φ116",
+          "tolerance": "±0.1",
+          "type": "general_hole"
+        },
+        {
+          "description": "端面孔径",
+          "size": "φ62",
+          "tolerance": "±0.1",
+          "type": "general_hole"
+        }
+      ],
+      "planes": [
+        {
+          "description": "长度",
+          "size": "210",
+          "tolerance": "±0.2"
+        }
+      ],
+      "shafts": [],
+      "threads": [],
+      "slots": [],
+      "special": [
+        "调质处理HRC28-32"
+      ],
+      "counters": {
+        "holes": 4,
+        "planes": 1,
+        "threads": 1,
+        "slots": 1
+      }
+    },
+    "summary": {
+      "hole_count": 4,
+      "plane_count": 1,
+      "thread_count": 1,
+      "slot_count": 1,
+      "special_count": 1,
+      "total_features": 7
+    }
+  },
+  "工艺路线": [
+    {
+      "step_no": 10,
+      "name": "钻孔",
+      "content": "钻到所需直径，留精加工余量",
+      "equipment": "钻床/加工中心",
+      "parameters": {
+        "钻头": "麻花钻",
+        "转速": "300-800rpm"
+      },
+      "time": "0.5小时",
+      "rule_source": "hole_rule"
+    },
+    {
+      "step_no": 20,
+      "name": "中心钻定位",
+      "content": "用中心钻钻定位孔",
+      "equipment": "钻床/加工中心",
+      "parameters": {
+        "钻头": "中心钻",
+        "转速": "800-1200rpm"
+      },
+      "time": "0.2小时",
+      "rule_source": "hole_rule"
+    },
+    {
+      "step_no": 30,
+      "name": "扩孔/铰孔",
+      "content": "精加工孔到尺寸",
+      "equipment": "钻床/加工中心",
+      "parameters": {
+        "刀具": "扩孔钻/铰刀",
+        "精度": "H7-H8"
+      },
+      "time": "0.3小时",
+      "rule_source": "hole_rule"
+    },
+    {
+      "step_no": 40,
+      "name": "倒角",
+      "content": "孔口倒角去毛刺",
+      "equipment": "钻床/加工中心",
+      "parameters": {
+        "刀具": "倒角刀",
+        "角度": "45°"
+      },
+      "time": "0.1小时",
+      "rule_source": "hole_rule"
+    }
+  ],
+  "特殊要求": [
+    "调质处理HRC28-32",
+    "未注倒角C1",
+    "去毛刺"
+  ],
+  "工时统计": {
+    "总工时": "1.1小时",
+    "工序数量": 4
+  },
+  "使用规则": [
+    "hole_rule"
+  ],
+  "备注": "本工艺卡片由规则引擎自动生成，需工艺员审核确认。"
+}

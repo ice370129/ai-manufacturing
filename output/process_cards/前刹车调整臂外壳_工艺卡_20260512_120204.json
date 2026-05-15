@@ -1,0 +1,190 @@
+{
+  "工艺卡片信息": {
+    "卡片编号": "PC-20260512120204",
+    "生成时间": "2026-05-12 12:02:04",
+    "生成方式": "规则引擎自动生成"
+  },
+  "零件信息": {
+    "名称": "前刹车调整臂外壳",
+    "图号": "",
+    "材料": "",
+    "批量": 1,
+    "零件类型": "general_part",
+    "毛坯类型": "铸件"
+  },
+  "特征分析": {
+    "part_name": "前刹车调整臂外壳",
+    "part_type": "general_part",
+    "blank_type": "铸件",
+    "material": "",
+    "features": {
+      "holes": [],
+      "planes": [],
+      "shafts": [],
+      "threads": [],
+      "slots": [],
+      "special": [],
+      "counters": {
+        "holes": 3,
+        "planes": 0,
+        "threads": 0,
+        "slots": 0
+      }
+    },
+    "summary": {
+      "hole_count": 3,
+      "plane_count": 0,
+      "thread_count": 0,
+      "slot_count": 0,
+      "special_count": 0,
+      "total_features": 3
+    }
+  },
+  "工艺路线": [
+    {
+      "step_no": 10,
+      "name": "铸造",
+      "content": "砂型铸造，获得铸件毛坯",
+      "equipment": "铸造生产线",
+      "parameters": {
+        "铸造方法": "砂型铸造",
+        "材料": "HT200/HT150"
+      },
+      "time": "8小时",
+      "rule_source": "casting_rule"
+    },
+    {
+      "step_no": 20,
+      "name": "清砂处理",
+      "content": "去除铸件表面型砂、浇冒口、飞边",
+      "equipment": "抛丸机/清砂设备",
+      "parameters": {
+        "清理方法": "抛丸/喷砂"
+      },
+      "time": "2小时",
+      "rule_source": "casting_rule"
+    },
+    {
+      "step_no": 30,
+      "name": "热处理",
+      "content": "时效处理，消除铸造应力",
+      "equipment": "热处理炉",
+      "parameters": {
+        "处理工艺": "自然时效/人工时效"
+      },
+      "time": "24小时",
+      "rule_source": "casting_rule"
+    },
+    {
+      "step_no": 40,
+      "name": "时效处理",
+      "content": "二次时效，消除加工应力",
+      "equipment": "热处理炉",
+      "parameters": {
+        "处理温度": "150-200℃",
+        "时间": "6小时"
+      },
+      "time": "8小时",
+      "rule_source": "casting_rule"
+    },
+    {
+      "step_no": 50,
+      "name": "粗加工",
+      "content": "粗加工各基准面，去除大部分余量",
+      "equipment": "铣床/镗床",
+      "parameters": {
+        "加工余量": "3-5mm"
+      },
+      "time": "3小时",
+      "rule_source": "casting_rule"
+    },
+    {
+      "step_no": 60,
+      "name": "精加工",
+      "content": "精加工到尺寸，保证精度要求",
+      "equipment": "加工中心",
+      "parameters": {
+        "精度": "IT7-IT8"
+      },
+      "time": "4小时",
+      "rule_source": "casting_rule"
+    },
+    {
+      "step_no": 70,
+      "name": "钻孔",
+      "content": "钻到所需直径，留精加工余量",
+      "equipment": "钻床/加工中心",
+      "parameters": {
+        "钻头": "麻花钻",
+        "转速": "300-800rpm"
+      },
+      "time": "0.5小时",
+      "rule_source": "hole_rule"
+    },
+    {
+      "step_no": 80,
+      "name": "钻孔/攻丝",
+      "content": "加工孔系和螺纹",
+      "equipment": "钻床/加工中心",
+      "parameters": {
+        "孔精度": "H7-H8"
+      },
+      "time": "2小时",
+      "rule_source": "casting_rule"
+    },
+    {
+      "step_no": 90,
+      "name": "去毛刺",
+      "content": "去除加工毛刺，倒角",
+      "equipment": "手工/振动研磨",
+      "parameters": {
+        "倒角": "C1-C3"
+      },
+      "time": "0.5小时",
+      "rule_source": "casting_rule"
+    },
+    {
+      "step_no": 100,
+      "name": "清洗",
+      "content": "高压清洗，去除切屑和油污",
+      "equipment": "高压清洗机",
+      "parameters": {
+        "清洗压力": "5-10MPa"
+      },
+      "time": "0.5小时",
+      "rule_source": "casting_rule"
+    },
+    {
+      "step_no": 110,
+      "name": "喷漆/防锈",
+      "content": "表面喷漆或防锈处理",
+      "equipment": "喷漆设备",
+      "parameters": {
+        "涂层": "防锈漆/面漆"
+      },
+      "time": "2小时",
+      "rule_source": "casting_rule"
+    },
+    {
+      "step_no": 120,
+      "name": "检验",
+      "content": "按图纸和工艺要求全面检验",
+      "equipment": "检测设备",
+      "parameters": {
+        "检验依据": "图纸/工艺文件"
+      },
+      "time": "1小时",
+      "rule_source": "casting_rule"
+    }
+  ],
+  "特殊要求": [],
+  "工时统计": {
+    "总工时": "55.5小时",
+    "工序数量": 12
+  },
+  "使用规则": [
+    "casting_rule",
+    "hole_rule"
+  ],
+  "备注": "本工艺卡片由规则引擎自动生成，需工艺员审核确认。"
+}

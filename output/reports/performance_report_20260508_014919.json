@@ -1,0 +1,46 @@
+{
+  "report_time": "2026-05-08T01:49:19.295375",
+  "summary": {
+    "total_drawings_processed": 3,
+    "successful_parses": 0,
+    "failed_parses": 3,
+    "success_rate_percent": 0.0,
+    "total_processing_time_seconds": 17.01,
+    "avg_time_per_drawing_seconds": 0,
+    "fastest_processing_time": 0,
+    "slowest_processing_time": 0,
+    "fastest_file": "零件图.jpg",
+    "slowest_file": "a73d170f736f70703063ccc9a62cc377.jpg",
+    "process_cards_generated": 0,
+    "records_saved_to_db": 0
+  },
+  "detailed_results": [
+    {
+      "source_file": "A1-夹具装配图(1).jpg",
+      "source_path": "C:\\Users\\lijun\\Desktop\\ai制造\\ai制造系统 v0.4\\input_drawings\\A1-夹具装配图(1).jpg",
+      "processing_time_seconds": 4.89,
+      "success": false,
+      "parsed_data": {},
+      "timestamp": "2026-05-08T01:49:07.175343",
+      "prompt_type": "assembly_drawing"
+    },
+    {
+      "source_file": "a73d170f736f70703063ccc9a62cc377.jpg",
+      "source_path": "C:\\Users\\lijun\\Desktop\\ai制造\\ai制造系统 v0.4\\input_drawings\\a73d170f736f70703063ccc9a62cc377.jpg",
+      "processing_time_seconds": 7.52,
+      "success": false,
+      "parsed_data": {},
+      "timestamp": "2026-05-08T01:49:14.691228",
+      "prompt_type": "default"
+    },
+    {
+      "source_file": "零件图.jpg",
+      "source_path": "C:\\Users\\lijun\\Desktop\\ai制造\\ai制造系统 v0.4\\input_drawings\\零件图.jpg",
+      "processing_time_seconds": 4.6,
+      "success": false,
+      "parsed_data": {},
+      "timestamp": "2026-05-08T01:49:19.295375",
+      "prompt_type": "part_drawing"
+    }
+  ]
+}

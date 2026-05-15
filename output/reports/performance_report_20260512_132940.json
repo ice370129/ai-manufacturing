@@ -1,0 +1,56 @@
+{
+  "report_time": "2026-05-12T13:29:40.588351",
+  "summary": {
+    "total_drawings_processed": 3,
+    "successful_parses": 1,
+    "failed_parses": 2,
+    "success_rate_percent": 33.33,
+    "total_processing_time_seconds": 437.44,
+    "avg_time_per_drawing_seconds": 80.15,
+    "fastest_processing_time": 80.15,
+    "slowest_processing_time": 80.15,
+    "fastest_file": "零件图.jpg",
+    "slowest_file": "A1-夹具装配图(1).jpg",
+    "process_cards_generated": 0,
+    "records_saved_to_db": 0
+  },
+  "detailed_results": [
+    {
+      "source_file": "A1-夹具装配图(1).jpg",
+      "source_path": "C:\\Users\\lijun\\Desktop\\ai制造\\ai制造系统 v0.4\\input_drawings\\A1-夹具装配图(1).jpg",
+      "processing_time_seconds": 235.99,
+      "success": false,
+      "parsed_data": {},
+      "timestamp": "2026-05-12T13:26:19.136775",
+      "prompt_type": "assembly_drawing"
+    },
+    {
+      "source_file": "a73d170f736f70703063ccc9a62cc377.jpg",
+      "source_path": "C:\\Users\\lijun\\Desktop\\ai制造\\ai制造系统 v0.4\\input_drawings\\a73d170f736f70703063ccc9a62cc377.jpg",
+      "processing_time_seconds": 121.3,
+      "success": false,
+      "parsed_data": {},
+      "timestamp": "2026-05-12T13:28:20.432996",
+      "prompt_type": "default"
+    },
+    {
+      "source_file": "零件图.jpg",
+      "source_path": "C:\\Users\\lijun\\Desktop\\ai制造\\ai制造系统 v0.4\\input_drawings\\零件图.jpg",
+      "processing_time_seconds": 80.15,
+      "success": true,
+      "parsed_data": {
+        "标注内容": "长度方向总长",
+        "数值": "70",
+        "公差": "±0.24",
+        "_metadata": {
+          "source_file": "零件图.jpg",
+          "prompt_type": "part_drawing",
+          "model_used": "glm-4.6v-flash",
+          "parse_time": "2026-05-12 13:29:40"
+        }
+      },
+      "timestamp": "2026-05-12T13:29:40.587403",
+      "prompt_type": "part_drawing"
+    }
+  ]
+}

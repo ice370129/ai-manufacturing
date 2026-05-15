@@ -1,0 +1,11 @@
+{
+  "标注内容": "总长方向尺寸",
+  "数值": "70",
+  "公差": "±0.24",
+  "_metadata": {
+    "source_file": "零件图.jpg",
+    "prompt_type": "part_drawing",
+    "model_used": "glm-4.6v-flash",
+    "parse_time": "2026-05-12 13:45:20"
+  }
+}

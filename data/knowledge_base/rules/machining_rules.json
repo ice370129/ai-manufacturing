@@ -1,0 +1,51 @@
+[
+  {
+    "id": "rule_001",
+    "name": "钻孔工艺",
+    "condition": {
+      "特征类型": [
+        "孔",
+        "螺纹孔"
+      ],
+      "材料": [
+        "45钢",
+        "Q235",
+        "HT200"
+      ]
+    },
+    "actions": [
+      {
+        "type": "process_step",
+        "name": "钻孔",
+        "tool": "麻花钻"
+      },
+      {
+        "type": "process_step",
+        "name": "倒角",
+        "tool": "倒角刀"
+      }
+    ]
+  },
+  {
+    "id": "rule_002",
+    "name": "平面铣削",
+    "condition": {
+      "特征类型": [
+        "平面",
+        "槽"
+      ]
+    },
+    "actions": [
+      {
+        "type": "process_step",
+        "name": "粗铣",
+        "tool": "面铣刀"
+      },
+      {
+        "type": "process_step",
+        "name": "精铣",
+        "tool": "精铣刀"
+      }
+    ]
+  }
+]

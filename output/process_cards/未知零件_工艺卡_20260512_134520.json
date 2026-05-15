@@ -1,0 +1,132 @@
+{
+  "工艺卡片信息": {
+    "卡片编号": "PC-20260512134520",
+    "生成时间": "2026-05-12 13:45:20",
+    "生成方式": "规则引擎自动生成"
+  },
+  "零件信息": {
+    "名称": "未知零件",
+    "图号": "",
+    "材料": "",
+    "批量": 1,
+    "零件类型": "general_part",
+    "毛坯类型": "型材"
+  },
+  "特征分析": {
+    "part_name": "",
+    "part_type": "general_part",
+    "blank_type": "型材",
+    "material": "",
+    "features": {
+      "holes": [],
+      "planes": [],
+      "shafts": [],
+      "threads": [],
+      "slots": [],
+      "special": [],
+      "counters": {
+        "holes": 0,
+        "planes": 0,
+        "threads": 0,
+        "slots": 0
+      }
+    },
+    "summary": {
+      "hole_count": 0,
+      "plane_count": 0,
+      "thread_count": 0,
+      "slot_count": 0,
+      "special_count": 0,
+      "total_features": 0
+    }
+  },
+  "工艺路线": [
+    {
+      "step_no": 10,
+      "name": "下料",
+      "content": "按图纸尺寸下料",
+      "equipment": "锯床/剪板机",
+      "parameters": {
+        "下料方式": "锯切/剪切",
+        "余量": "3-5mm"
+      },
+      "time": "0.5小时",
+      "rule_source": "default_rule"
+    },
+    {
+      "step_no": 20,
+      "name": "粗加工",
+      "content": "粗加工各面，去除大部分余量",
+      "equipment": "铣床/车床",
+      "parameters": {
+        "加工余量": "2-3mm"
+      },
+      "time": "1-2小时",
+      "rule_source": "default_rule"
+    },
+    {
+      "step_no": 30,
+      "name": "精加工",
+      "content": "精加工到尺寸，保证精度要求",
+      "equipment": "车床",
+      "parameters": {
+        "精度": "IT7-IT8"
+      },
+      "time": "2-3小时",
+      "rule_source": "default_rule"
+    },
+    {
+      "step_no": 40,
+      "name": "钻孔/攻丝",
+      "content": "加工孔系和螺纹",
+      "equipment": "钻床/加工中心",
+      "parameters": {
+        "孔精度": "H7-H8"
+      },
+      "time": "1-2小时",
+      "rule_source": "default_rule"
+    },
+    {
+      "step_no": 50,
+      "name": "去毛刺",
+      "content": "去除加工毛刺，倒角",
+      "equipment": "手工/振动研磨",
+      "parameters": {
+        "倒角": "C0.5-C2"
+      },
+      "time": "0.5小时",
+      "rule_source": "default_rule"
+    },
+    {
+      "step_no": 60,
+      "name": "清洗",
+      "content": "清洗零件，去除切屑和油污",
+      "equipment": "清洗机",
+      "parameters": {
+        "清洗剂": "煤油/专用清洗液"
+      },
+      "time": "0.5小时",
+      "rule_source": "default_rule"
+    },
+    {
+      "step_no": 70,
+      "name": "检验",
+      "content": "按图纸和工艺要求检验",
+      "equipment": "检测设备",
+      "parameters": {
+        "检验依据": "图纸/工艺文件"
+      },
+      "time": "1小时",
+      "rule_source": "default_rule"
+    }
+  ],
+  "特殊要求": [],
+  "工时统计": {
+    "总工时": "8.0小时",
+    "工序数量": 7
+  },
+  "使用规则": [
+    "default_rule"
+  ],
+  "备注": "本工艺卡片由规则引擎自动生成，需工艺员审核确认。"
+}

@@ -1,0 +1,14 @@
+{
+  "序号": "1",
+  "零件名称": "销",
+  "图号": "GB/T 119.1-2000",
+  "数量": "2",
+  "材料": "45钢",
+  "零件图号": "GB/T 119.1-2000",
+  "_metadata": {
+    "source_file": "A1-夹具装配图(1).jpg",
+    "prompt_type": "assembly_drawing",
+    "model_used": "glm-4.6v-flash",
+    "parse_time": "2026-05-12 13:42:31"
+  }
+}
