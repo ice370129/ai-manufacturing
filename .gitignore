@@ -216,3 +216,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# 自定义规则
+output/*
+!output/.gitkeep  # 保留空文件以保持目录结构
+
+# 大文件
+*.jpg
+*.png
+*.pdf
+!example_drawing.jpg  # 保留一个示例图片
